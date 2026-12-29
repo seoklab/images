@@ -48,6 +48,7 @@ RUN mkdir -p /tmp/shs && cd /tmp/shs && \
     git clone --depth 1 -b ${SHS_BRANCH} https://github.com/HewlettPackard/shs-cxi-driver.git cxi-driver && \
     git clone --depth 1 -b ${SHS_BRANCH} https://github.com/HewlettPackard/shs-libcxi.git libcxi && \
     mkdir -p cassini-headers/install && ln -s ../include cassini-headers/install/include && \
+    ln -s ../share cassini-headers/install/share && \
     mkdir -p ${SLINGSHOT_PREFIX}/include ${SLINGSHOT_PREFIX}/share && \
     cp -r cassini-headers/include/. ${SLINGSHOT_PREFIX}/include/ && \
     cp -r cassini-headers/share/. ${SLINGSHOT_PREFIX}/share/ && \
